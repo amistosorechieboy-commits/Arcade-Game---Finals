@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amistoso Rechie, Finals</title>
+    <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+
+    <div class="menu-container" id="menuPage">
+        <div class="game-grid">
+
+            <div class="game-card">
+                <img src="asset/WordScramble_Space_01.jpg" alt="Word Scramble Game">
+                <div class="game-details">
+                    <h2 class="game-title">Word Scramble</h2>
+                    <p class="game-description">Test your vocabulary!</p>
+                    <button class="play-button" onclick="loadScrambleGame()">Play Now</button>
+                </div>
+            </div>
+
+            <div class="game-card">
+                <img src="asset/4pics.png" alt="Game 2 Logo">
+                <div class="game-details">
+                    <h2 class="game-title">4 Pics 1 Word</h2>
+                    <p class="game-description">Test your Visual Thinking</p>
+                    <a href="4pics/4pics.html" target="_blank" rel="noopener noreferrer">Play Now</a>
+                </div>
+            </div>
+
+            <div class="game-card">
+                <img src="asset/snakesnladders.jpg" alt="Game 3 Logo">
+                <div class="game-details">
+                    <h2 class="game-title">Snake & Ladder</h2>
+                    <p class="game-description">Coming Soon!</p>
+                    <a href="https://www.y8.com/games/snake_and_ladder_html5" target="_blank" rel="noopener noreferrer">Play Now</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="info-buttons">
+            <button id="gameMechanicsBtn">Game Mechanics</button>
+            <button id="developersInfoBtn">Developers Info</button>
+        </div>
+    </div>
+
+    <div class="container" id="gamePage" style="display: none;">
+        <div class="header">
+            <div id="timer">Time: <span id="time">120</span></div>
+            <div id="score">Score: <span id="currentScore">0</span></div>
+        </div>
+        <div id="question"></div>
+        <input type="text" id="answer" placeholder="Your Answer">
+        <button id="submitBtn">Submit Answer</button>
+        <div id="result"></div>
+        <button id="backToMenuBtn">Back to Menu</button>
+        <button id="refreshBtn">Refresh</button>
+    </div>
+
+    <div id="gameMechanicsPage" style="display: none;">
+        <h2>Game Mechanics</h2>
+        <p>1. Word Scramble - Players are presented with a jumbled set of letters that form a word or phrase. The core mechanic involves rearranging these letters to correctly spell out the hidden word. Points are awarded based on the length and complexity of the word, encouraging players to find the longest possible solution. A timer adds a sense of urgency, challenging players to unscramble words quickly and efficiently. Successful unscrambling leads to a new set of letters, continuing the cycle of word-based puzzles.</p>
+        <p>2. Squid Game (Inspired)- Players compete in a series of deadly challenges, each with simple rules but high stakes. The core mechanic revolves around successfully completing these challenges, such as "Red Light, Green Light" or a dalgona candy carving game, without being eliminated. Failure to adhere to the rules results in immediate elimination from the game, emphasizing precision and timing. Strategic alliances and betrayals add a layer of social gameplay, influencing survival. The last player standing wins a substantial prize, incentivizing ruthless competition.</p>
+        <p>3. Classic Arcade - Players control a spaceship, defending against waves of descending alien invaders. The primary mechanic involves shooting down the aliens while dodging their projectiles. As the game progresses, the aliens move faster and fire more frequently, increasing the difficulty. Players earn points for each alien defeated, encouraging skillful aiming and quick reflexes. The game ends when the player's ship is hit by an alien projectile or the aliens reach the bottom of the screen, challenging players to survive as long as possible.</p>
+
+        <button id="backToMenuFromMechanicsBtn">Back to Menu</button>
+    </div>
+
+    <div id="developersInfoPage" style="display: none;">
+        <h2>Developer's Info</h2>
+        <p>Developed by: Rechie Amistoso</p>
+        <button id="backToMenuFromDevelopersBtn">Back to Menu</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
